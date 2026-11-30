@@ -34,9 +34,21 @@ A neural network project built from scratch to understand how neural networks le
 
 ### 🖥️ [ZEXX Terminal](https://github.com/Vikasyadav12960/zexx-terminal)
 
-A modular terminal application for discovering and launching applications.
+A keyboard-driven Python app launcher with saved workspaces, a system monitor, and replayable grid experiments.
 
 **Focus:** Python • Terminal UI • Modular Architecture • Developer Tools
+
+### [X7 AI](https://github.com/Vikasyadav12960/X7-ai)
+
+A local tool that scores URLs without opening them. It keeps a history of URL origins and can explain its findings with Ollama.
+
+### [FlySudoku](https://github.com/Vikasyadav12960/FlySudoku)
+
+Flight Lab is a browser and desktop arcade where an agent learns from moves in Sudoku, memory pairs, and bubble launch.
+
+### [ML Study Guide](https://github.com/Vikasyadav12960/M-L)
+
+A searchable machine learning curriculum with a progress tracker and an interactive regression lab.
 
 ---
 
