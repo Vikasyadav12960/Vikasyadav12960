@@ -4,6 +4,8 @@
 
 I'm a developer interested in **software, reverse engineering, machine learning, and developer tools**.
 
+[Visit my portfolio](https://portxf.netlify.app/).
+
 * 🔭 Currently building **Nuexx** — a neural network from scratch
 * 🛠️ Building **ZEXX Terminal** — a modular terminal application
 * 🧠 Learning **Machine Learning & Neural Networks**
@@ -40,15 +42,19 @@ A keyboard-driven Python app launcher with saved workspaces, a system monitor, a
 
 ### [X7 AI](https://github.com/Vikasyadav12960/X7-ai)
 
-A local tool that scores URLs without opening them. It keeps a history of URL origins and can explain its findings with Ollama.
+A local tool that scores URLs without opening them. It can export scan history as JSON and explain its findings with Ollama when enabled.
 
 ### [FlySudoku](https://github.com/Vikasyadav12960/FlySudoku)
 
-Flight Lab is a browser and desktop arcade where an agent learns from moves in Sudoku, memory pairs, and bubble launch.
+Flight Lab is a browser and desktop arcade where an agent learns from moves in Sudoku, memory pairs, and bubble launch. Pause the browser demo to inspect one move at a time. [Try Flight Lab](https://portxf.netlify.app/demos/flysudoku/).
 
 ### [ML Study Guide](https://github.com/Vikasyadav12960/M-L)
 
-A searchable machine learning curriculum with a progress tracker and an interactive regression lab.
+A searchable machine learning curriculum with an unfinished-topics filter and an interactive regression lab. [Open the study guide](https://chadhuvukondi.netlify.app/).
+
+### [Splitnote](https://splitnot.netlify.app/)
+
+An offline-friendly ledger for shared bills. Add or edit expenses, see who owes whom, and export a backup when moving to another device.
 
 ---
 
