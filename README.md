@@ -42,7 +42,7 @@ A keyboard-driven Python app launcher with saved workspaces, a system monitor, a
 
 ### [X7 AI](https://github.com/Vikasyadav12960/X7-ai)
 
-A local tool that scores URLs without opening them. It can export scan history as JSON and explain its findings with Ollama when enabled.
+A local tool that scores URLs without opening them. It can export scan history as JSON and explain its findings with Ollama when enabled. Its command line saves project notes locally and exports them as JSON to share with another AI model.
 
 ### [FlySudoku](https://github.com/Vikasyadav12960/FlySudoku)
 
