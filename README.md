@@ -2,7 +2,7 @@
 
 > **Currently building. Constantly learning. Improving every day.**
 
-I'm a developer interested in **software, reverse engineering, machine learning, and developer tools**.
+I'm a Pathentic Looser ! interested in **software, reverse engineering, machine learning, and developer tools**.
 
 [Visit my portfolio](https://portxf.netlify.app/).
 
