@@ -2,8 +2,9 @@
 
 > **Currently building. Constantly learning. Improving every day.**
 
-I'm a Pathentic Looser ! interested in **software, reverse engineering, machine learning, and developer tools**.
-
+I'm a Pathentic Looser ! who is  interested in **software,larping , machine learning, and developer tools**.
+and i just keep checking them out that's all 
+ 
 [Visit my portfolio](https://portxf.netlify.app/).
 
 * 🔭 Currently building **Nuexx** — a neural network from scratch
