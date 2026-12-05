@@ -1,20 +1,8 @@
 # 👋 Hey, I'm Vikas Katta
 
-> **Currently building. Constantly learning. Improving every day.**
+I build developer tools and study how machine learning works from the ground up. My projects use Python, C, C++, and .NET.
 
-I'm a Pathentic Looser ! who is  interested in **software,larping , machine learning, and developer tools**.
-and i just keep checking them out that's all 
- 
-[Visit my portfolio](https://portxf.netlify.app/).
-
-* 🔭 Currently building **Nuexx** — a neural network from scratch
-* 🛠️ Building **ZEXX Terminal** — a modular terminal application
-* 🧠 Learning **Machine Learning & Neural Networks**
-* 💻 Working with **Python, C, C++, and .NET**
-* 🚀 Interested in open source and building things from scratch
-* I’m always looking for ways to improve.
-
----
+[Visit my portfolio](https://portxf.netlify.app/) · [Find my links](https://github.com/Vikasyadav12960/Socials)
 
 ## 💻 Tech Stack
 
