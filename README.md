@@ -29,6 +29,10 @@ A keyboard-driven Python app launcher with saved workspaces, a system monitor, a
 
 **Focus:** Python • Terminal UI • Modular Architecture • Developer Tools
 
+### [AetherStudio](https://portxf.netlify.app/#aetherstudio)
+
+I built a browser instrument with JavaScript and the Web Audio API. Play chords over a 16-step drum pattern, shape the sound with an XY pad, and record the performance as a stereo WAV.
+
 ### [X7 AI](https://github.com/Vikasyadav12960/X7-ai)
 
 A local tool that scores URLs without opening them. It can export scan history as JSON and explain its findings with Ollama when enabled. Its command line saves project notes locally and exports them as JSON to share with another AI model.
