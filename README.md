@@ -19,7 +19,7 @@ I build developer tools and study how machine learning works from the ground up.
 
 ### 🧠 [Nuexx](https://github.com/Vikasyadav12960/nuexx)
 
-A neural network project built from scratch to understand how neural networks learn.
+And a  neural network project built from scratch to understand how neural networks learn.
 
 **Focus:** Neurons • Layers • Activations • Loss Functions • Learning
 
