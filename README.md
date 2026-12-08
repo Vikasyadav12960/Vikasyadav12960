@@ -19,7 +19,7 @@ I build developer tools and study how machine learning works from the ground up.
 
 ### 🧠 [Nuexx](https://github.com/Vikasyadav12960/nuexx)
 
-And a  neural network project built from scratch to understand how neural networks learn.
+A neural network project built from scratch to understand how neural networks learn.
 
 **Focus:** Neurons • Layers • Activations • Loss Functions • Learning
 
@@ -35,11 +35,11 @@ I built a browser instrument with JavaScript and the Web Audio API. Play chords 
 
 ### [X7 AI](https://github.com/Vikasyadav12960/X7-ai)
 
-A local tool that scores URLs without opening them. It can export scan history as JSON and explain its findings with Ollama when enabled. Its command line saves project notes locally and exports them as JSON to share with another AI model.
+A local tool that scores URLs without opening them. It can export scan history as JSON and explain its findings with Ollama when enabled. Its command line saves project notes locally and exports them for portability.
 
 ### [FlySudoku](https://github.com/Vikasyadav12960/FlySudoku)
 
-Flight Lab is a browser and desktop arcade where an agent learns from moves in Sudoku, memory pairs, and bubble launch. Pause the browser demo to inspect one move at a time. [Try Flight Lab](https://portxf.netlify.app/demos/flysudoku/).
+Flight Lab is a browser and desktop arcade where an agent learns from moves in Sudoku, memory pairs, and bubble launch. Pause the browser demo to inspect one move at a time.
 
 ### [ML Study Guide](https://github.com/Vikasyadav12960/M-L)
 
@@ -48,3 +48,7 @@ A searchable machine learning curriculum with an unfinished-topics filter and an
 ### [Splitnote](https://splitnot.netlify.app/)
 
 An offline-friendly ledger for shared bills. Add or edit expenses, see who owes whom, and export a backup when moving to another device.
+
+## 🧰 Agent Skill
+
+[Prompting and Agent Harnessing](.github/skills/prompting-and-agent-harnessing/SKILL.md) — a practical guide to clear coding-agent prompts, scoped permissions, safe tool use, and validation.
