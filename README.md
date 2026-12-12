@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Vikas just me 
+# 👋 Hey, I'm Vikas just myself
 
 I build developer tools and study how machine learning works from the ground up. My projects use Python, C, C++, and .NET.
 
